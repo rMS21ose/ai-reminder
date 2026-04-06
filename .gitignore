@@ -1,0 +1,4 @@
+# Ignore nothing sensitive for now
+__pycache__/
+*.pyc
+.env

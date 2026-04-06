@@ -1,0 +1,26 @@
+[
+  {
+    "task": "Check and reply to emails",
+    "time": "8:30 AM",
+    "priority": "High",
+    "notes": "",
+    "recurrence": "daily"
+  },
+  {
+    "task": "Team sync meeting",
+    "time": "10:00 AM",
+    "priority": "Medium",
+    "notes": "Join Zoom link",
+    "recurrence": "weekly",
+    "day": "Friday"
+  },
+  {
+    "task": "Review weekly report",
+    "time": "4:00 PM",
+    "priority": "Medium",
+    "notes": "",
+    "recurrence": "every_x_days",
+    "interval": 3,
+    "start_date": "01-04-2026"
+  }
+]
